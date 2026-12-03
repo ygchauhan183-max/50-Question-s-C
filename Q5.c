@@ -8,4 +8,3 @@ int main()
     scanf("%f", &c);
     printf("Fahrenheit °F = %.2f", c * (9.0 / 5.0) + 32);
     return 0;
-}
