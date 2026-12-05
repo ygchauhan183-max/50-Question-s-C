@@ -2,7 +2,7 @@
 
 int main()
 {
-    int n, fact, sum;
+    int n, sum;
     printf("Enter the number: ");
     scanf("%d", &n);
     for (int i = 0; i < n; i++)
