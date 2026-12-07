@@ -20,7 +20,7 @@ int main() {
         }
         
         if(isp==1 ){
-            printf(" %d\n",i);
+            printf("prime number is %d\n",i);
         }
         
     }
