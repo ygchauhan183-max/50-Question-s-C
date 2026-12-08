@@ -1,14 +1,19 @@
 #include <stdio.h>
 
 int main() {
-    int n, digit;
+    int n, digit,reverse;
     printf("Enter the number: ");
     scanf("%d", &n);
-    while (n != 0)
+    int t=n;
+    while (n!= 0)
+    
     {
         digit = n % 10;
+        reverse=reverse*10+digit;
         n = n / 10;
-        printf("%d", digit);
+    }
+    if(reverse==t){
+        printf("palindrome number\n");        
     }
     
     return 0;
